@@ -300,7 +300,7 @@
     description: "A comprehensive developer toolkit designed to accelerate Unity prototyping and workflow for character controllers.",
     challenge: "Developing a scalable ‘Souls’-style character controller requires managing a high degree of complexity in concurrent states (locomotion, combat, animations, and inverse kinematics) without falling into rigid dependencies or massive conditional blocks in the update cycle. The main architectural challenge was to build a base system that completely separated the movement logic from the combat actions, while at the same time providing an intuitive visual interface so that game designers could configure these complex interactions without having to manipulate the source code.",
     solution: "I designed an event-driven framework that uses an Asynchronous Priority Queue for the action system, achieving total decoupling between the movement modules (BaseLocomotionComponent) and offensive states. To enhance this, I developed a proprietary Tag System—inspired by Unreal Engine's Data Tables—integrated through custom editor windows (ActionsManagerWindow, LocomotionMapsManagerWindow). This allows designers to assign dynamic IK weights and animation priorities visually, while at runtime the system resolves state validations in O(1) complexity using bitmasking to ensure optimal performance.",
-    github: "https://github.com/Jisas/UltimateController",
+    github: "https://github.com/Jisas/RPGEntityFramework-Documentation/wiki",
     detailsLink: "ultimate-framework-details.html"
   },
 ];
