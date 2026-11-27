@@ -216,17 +216,6 @@
 
   const portfolioData = [
   {
-    id: "earth-pulse",
-    title: "Earth Pulse",
-    category: "Combat-based RPG / Music",
-    image: "assets/img/masonry-portfolio/Project-1.jpg",
-    description: "A combat-based RPG in which the game mechanics are governed by the rhythm of music.",
-    challenge: "In a music-reactive simulation, the biggest challenge is not only frequency detection, but how to efficiently synchronize multiple disparate systems (VFX, AI behavior, and UI) without creating highly coupled ‘spaghetti’ code. The challenge was to enable any object in the game to react to different frequency ranges in a dynamic and configurable way, while maintaining performance at 60 FPS.",
-    solution: "I designed a Centralized Event Architecture supported by a Modular Editor System based on the Strategy Pattern. Instead of rigid scripts, I implemented a system where reaction behaviors (reacting to bass, midrange, or pulse) are interchangeable ‘Strategies’. In addition, I developed custom tools for the Inspector (IndividualActionsCreatorWindow and Custom Attributes) that allow designers to map audio data to game events in real time without touching a single line of code, completely decoupling the engine logic from the data configuration.",
-    github: "https://github.com/Jisas/EarthPulse",
-    detailsLink: "earth-pulse-details.html"
-  },
-    {
     id: "space-travel",
     title: "Space Travel",
     category: "Endless Runner",
@@ -236,6 +225,17 @@
     solution: "I implemented a highly optimized Object Pooling system that recycles every entity on screen, completely eliminating the memory load caused by runtime instantiation. For movement and physics logic, I used a Delta-Time Scaling approach and simplified vector calculations, ensuring that the speed of the ship and projectiles was consistent regardless of frames per second (FPS). In addition, I integrated a Velocity Tracking system to manage collisions predictively, improving gameplay accuracy on touch screens.",
     github: "https://github.com/Jisas/SpaceTravel",
     detailsLink: "space-travel-details.html"
+  },
+  {
+    id: "earth-pulse",
+    title: "Earth Pulse",
+    category: "Combat-based RPG / Music",
+    image: "assets/img/masonry-portfolio/Project-1.jpg",
+    description: "A combat-based RPG in which the game mechanics are governed by the rhythm of music.",
+    challenge: "In a music-reactive simulation, the biggest challenge is not only frequency detection, but how to efficiently synchronize multiple disparate systems (VFX, AI behavior, and UI) without creating highly coupled ‘spaghetti’ code. The challenge was to enable any object in the game to react to different frequency ranges in a dynamic and configurable way, while maintaining performance at 60 FPS.",
+    solution: "I designed a Centralized Event Architecture supported by a Modular Editor System based on the Strategy Pattern. Instead of rigid scripts, I implemented a system where reaction behaviors (reacting to bass, midrange, or pulse) are interchangeable ‘Strategies’. In addition, I developed custom tools for the Inspector (IndividualActionsCreatorWindow and Custom Attributes) that allow designers to map audio data to game events in real time without touching a single line of code, completely decoupling the engine logic from the data configuration.",
+    github: "https://github.com/Jisas/EarthPulse",
+    detailsLink: "earth-pulse-details.html"
   },
   {
     id: "natuverse",
@@ -248,18 +248,7 @@
     github: "https://drive.google.com/file/d/19fHvah_I_pt9cKGhsiUboxHXkCyS33p7/view?usp=drive_link",
     detailsLink: "natuverse-details.html"
   },
-    {
-    id: "ultimate-framework",
-    title: "Ultimate Controller",
-    category: "Unity Tooling",
-    image: "assets/img/masonry-portfolio/Project-4.jpg",
-    description: "A comprehensive developer toolkit designed to accelerate Unity prototyping and workflow for character controllers.",
-    challenge: "Developing a scalable ‘Souls’-style character controller requires managing a high degree of complexity in concurrent states (locomotion, combat, animations, and inverse kinematics) without falling into rigid dependencies or massive conditional blocks in the update cycle. The main architectural challenge was to build a base system that completely separated the movement logic from the combat actions, while at the same time providing an intuitive visual interface so that game designers could configure these complex interactions without having to manipulate the source code.",
-    solution: "I designed an event-driven framework that uses an Asynchronous Priority Queue for the action system, achieving total decoupling between the movement modules (BaseLocomotionComponent) and offensive states. To enhance this, I developed a proprietary Tag System—inspired by Unreal Engine's Data Tables—integrated through custom editor windows (ActionsManagerWindow, LocomotionMapsManagerWindow). This allows designers to assign dynamic IK weights and animation priorities visually, while at runtime the system resolves state validations in O(1) complexity using bitmasking to ensure optimal performance.",
-    github: "https://github.com/Jisas/UltimateController",
-    detailsLink: "ultimate-framework-details.html"
-  },
-    {
+  {
     id: "survive-war",
     title: "Survive War",
     category: "Tactical Shooter",
@@ -270,7 +259,7 @@
     github: "https://github.com/Jisas/SurviveWar",
     detailsLink: "survive-war-details.html"
   },
-    {
+  {
     id: "lunar-lander",
     title: "Lunar Lander",
     category: "Physics Simulation",
@@ -291,6 +280,28 @@
     solution: "I developed a decoupled Finite State Machine (FSM) where actions and conditions are independent objects that can be combined to create complex AI behaviors without touching the core of the system. For communication between systems (such as triggering camera events when taking damage or updating the HUD when gaining an ability), I implemented a Global Event Manager based on the Observer pattern. In addition, I designed a dynamic camera system (CameraShakeNoise) and a progressive ability controller that allows for smooth gameplay expansion free of state bugs.",
     github: "https://drive.google.com/file/d/1gc5YtqH8j4Q4xAla6wXCR5yjbdE_ylvw/view?usp=drive_link",
     detailsLink: "aiv-metroid-details.html"
+  },
+  {
+    id: "rpg-entity-framework",
+    title: "RPG Entity Framework",
+    category: "Unity Tooling",
+    image: "assets/img/projects/rpg-entity-framework/cap-1.jpg", 
+    description: "A data-driven Unity Package Manager tool for multi-layered RPG character construction and ability management.",
+    challenge: "Building a robust system for multi-layered character stats, abilities, and status inhibitors required an architecture that avoided hardcoded dependencies. The main challenge was designing a fully modular tag and status system ready for the Unity Asset Store, ensuring designers could create complex entities visually.",
+    solution: "I leveraged ScriptableObjects and hierarchical tags to create a completely data-driven flow. Instead of traditional IMGUI, I built custom, scalable editor windows using UI Toolkit, providing a modern experience for configuring abilities and status inhibitors without writing code.",
+    github: "https://github.com/Jisas/RPG-Entity-Framework",
+    detailsLink: "rpg-entity-framework-details.html"
+  },
+  {
+    id: "ultimate-framework",
+    title: "Ultimate Controller",
+    category: "Unity Tooling",
+    image: "assets/img/masonry-portfolio/Project-4.jpg",
+    description: "A comprehensive developer toolkit designed to accelerate Unity prototyping and workflow for character controllers.",
+    challenge: "Developing a scalable ‘Souls’-style character controller requires managing a high degree of complexity in concurrent states (locomotion, combat, animations, and inverse kinematics) without falling into rigid dependencies or massive conditional blocks in the update cycle. The main architectural challenge was to build a base system that completely separated the movement logic from the combat actions, while at the same time providing an intuitive visual interface so that game designers could configure these complex interactions without having to manipulate the source code.",
+    solution: "I designed an event-driven framework that uses an Asynchronous Priority Queue for the action system, achieving total decoupling between the movement modules (BaseLocomotionComponent) and offensive states. To enhance this, I developed a proprietary Tag System—inspired by Unreal Engine's Data Tables—integrated through custom editor windows (ActionsManagerWindow, LocomotionMapsManagerWindow). This allows designers to assign dynamic IK weights and animation priorities visually, while at runtime the system resolves state validations in O(1) complexity using bitmasking to ensure optimal performance.",
+    github: "https://github.com/Jisas/UltimateController",
+    detailsLink: "ultimate-framework-details.html"
   },
 ];
 
