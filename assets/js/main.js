@@ -289,7 +289,7 @@
     description: "A data-driven Unity Package Manager tool for multi-layered RPG character construction and ability management.",
     challenge: "Building a robust system for multi-layered character stats, abilities, and status inhibitors required an architecture that avoided hardcoded dependencies. The main challenge was designing a fully modular tag and status system ready for the Unity Asset Store, ensuring designers could create complex entities visually.",
     solution: "I leveraged ScriptableObjects and hierarchical tags to create a completely data-driven flow. Instead of traditional IMGUI, I built custom, scalable editor windows using UI Toolkit, providing a modern experience for configuring abilities and status inhibitors without writing code.",
-    github: "https://github.com/Jisas/RPG-Entity-Framework",
+    github: "https://github.com/Jisas/RPGEntityFramework-Documentation/wiki",
     detailsLink: "rpg-entity-framework-details.html"
   },
   {
@@ -300,7 +300,7 @@
     description: "A comprehensive developer toolkit designed to accelerate Unity prototyping and workflow for character controllers.",
     challenge: "Developing a scalable ‘Souls’-style character controller requires managing a high degree of complexity in concurrent states (locomotion, combat, animations, and inverse kinematics) without falling into rigid dependencies or massive conditional blocks in the update cycle. The main architectural challenge was to build a base system that completely separated the movement logic from the combat actions, while at the same time providing an intuitive visual interface so that game designers could configure these complex interactions without having to manipulate the source code.",
     solution: "I designed an event-driven framework that uses an Asynchronous Priority Queue for the action system, achieving total decoupling between the movement modules (BaseLocomotionComponent) and offensive states. To enhance this, I developed a proprietary Tag System—inspired by Unreal Engine's Data Tables—integrated through custom editor windows (ActionsManagerWindow, LocomotionMapsManagerWindow). This allows designers to assign dynamic IK weights and animation priorities visually, while at runtime the system resolves state validations in O(1) complexity using bitmasking to ensure optimal performance.",
-    github: "https://github.com/Jisas/RPGEntityFramework-Documentation/wiki",
+    github: "https://github.com/Jisas/UltimateController",
     detailsLink: "ultimate-framework-details.html"
   },
 ];
