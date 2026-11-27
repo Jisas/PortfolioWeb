@@ -285,7 +285,7 @@
     id: "rpg-entity-framework",
     title: "RPG Entity Framework",
     category: "Unity Tooling",
-    image: "assets/img/projects/rpg-entity-framework/cap-1.jpg", 
+    image: "assets/img/projects/rpg-entity-framework/image-7.jpg", 
     description: "A data-driven Unity Package Manager tool for multi-layered RPG character construction and ability management.",
     challenge: "Building a robust system for multi-layered character stats, abilities, and status inhibitors required an architecture that avoided hardcoded dependencies. The main challenge was designing a fully modular tag and status system ready for the Unity Asset Store, ensuring designers could create complex entities visually.",
     solution: "I leveraged ScriptableObjects and hierarchical tags to create a completely data-driven flow. Instead of traditional IMGUI, I built custom, scalable editor windows using UI Toolkit, providing a modern experience for configuring abilities and status inhibitors without writing code.",
